@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Engineer Portfolio
 
-## Getting Started
+A modern, interactive portfolio showcasing my work as an AI Engineer, with a focus on
+computer vision, NLP, and real-world machine learning systems.
 
-First, run the development server:
+## 🔹 About
+This portfolio highlights projects where I designed, trained, and evaluated AI models,
+built end-to-end ML pipelines, and integrated intelligent systems into real-world
+applications.
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🔹 Featured Projects
+- **ABHIMANYU** – Computer vision system for elephant weight estimation using ML models
+- **Personalized Medicine** – NLP-based genetic mutation prediction using BioBERT
+- **BINKS** – AI-powered waste classification system integrated with IoT and blockchain
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Each project includes:
+- Problem context
+- Model approach
+- Metrics & performance
+- My role in building the system
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## 🔹 Tech Stack
+- Python, JavaScript, TypeScript
+- TensorFlow, PyTorch, HuggingFace
+- Computer Vision, NLP, Machine Learning
+- Next.js, React, Tailwind CSS
+- IoT & Blockchain integration
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🔹 Live Demo
+(Deployed on Vercel)
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔹 Author
+**Mohammed Yaseen Sutar**  
+AI Engineer  
+GitHub: https://github.com/apex-parzival  
+LinkedIn: https://www.linkedin.com/in/mohammedyaseen-sutar/
